@@ -1,0 +1,14 @@
+{
+  "id": "./",
+  "name": "VALI Control",
+  "short_name": "VALI",
+  "description": "Sistema de control operativo de unidades",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f2f6fa",
+  "theme_color": "#12395b",
+  "lang": "es",
+  "orientation": "portrait",
+  "icons": []
+}
