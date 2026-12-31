@@ -14,63 +14,107 @@
     content="#12395b"
   >
 
-  <title>VALI Control - PWA Prueba</title>
-
-  <!-- Manifiesto de la aplicación -->
   <link
     rel="manifest"
     href="./manifest.json"
   >
 
+  <title>VALI Control - Prueba de Integración</title>
+
   <style>
+    /* ==========================================
+       CONFIGURACIÓN GENERAL
+       ========================================== */
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html,
     body {
+      width: 100%;
+      height: 100%;
       margin: 0;
-      padding: 30px 20px;
-      font-family: Arial, sans-serif;
+      padding: 0;
+      overflow: hidden;
+
       background: #f2f6fa;
-      color: #12395b;
+      font-family: Arial, sans-serif;
+    }
+
+    /* ==========================================
+       CONTENEDOR PRINCIPAL
+       ========================================== */
+
+    .aplicacion {
+      display: flex;
+      flex-direction: column;
+
+      width: 100%;
+      height: 100%;
+      height: 100dvh;
+    }
+
+    /* ==========================================
+       ENCABEZADO DE PRUEBA
+       ========================================== */
+
+    .encabezado {
+      flex: 0 0 auto;
+
+      padding: 12px 16px;
+
+      background: #12395b;
+      color: #ffffff;
+
       text-align: center;
-    }
-
-    .tarjeta {
-      max-width: 400px;
-      margin: 60px auto;
-      padding: 30px 20px;
-      background: #ffffff;
-      border-radius: 15px;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
-    }
-
-    h1 {
-      color: #07815c;
-    }
-
-    .estado {
-      margin-top: 25px;
-      padding: 12px;
-      background: #e3f5eb;
-      border-radius: 8px;
+      font-size: 14px;
       font-weight: bold;
     }
+
+    /* ==========================================
+       IFRAME DE APPS SCRIPT
+       ========================================== */
+
+    .contenedor-iframe {
+      flex: 1;
+      min-height: 0;
+
+      background: #ffffff;
+    }
+
+    .visor {
+      display: block;
+
+      width: 100%;
+      height: 100%;
+
+      border: none;
+      background: #ffffff;
+    }
+
   </style>
 
 </head>
 
 <body>
 
-  <main class="tarjeta">
+  <main class="aplicacion">
 
-    <h1>VALI Control</h1>
+    <header class="encabezado">
+      VALI Control | Laboratorio de integración
+    </header>
 
-    <h2>Prueba PWA Android</h2>
+    <section class="contenedor-iframe">
 
-    <p>
-      Página independiente alojada en GitHub Pages.
-    </p>
+      <iframe
+        class="visor"
+        title="Aplicación de prueba de Google Apps Script"
+        src="https://script.google.com/macros/s/AKfycbwf117oSxLc30Vualzwfs-i08OAIdJqXBM5_Ipjyg-HNCrTQFHlkQ6bsNKVTGFPqxw/exec"
+        allow="fullscreen"
+      ></iframe>
 
-    <div class="estado">
-      Manifiesto PWA conectado
-    </div>
+    </section>
 
   </main>
 
